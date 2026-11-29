@@ -95,7 +95,7 @@ def main():
 
             elif action == 5:
                 print("Thank you for using the program!")
-
+                break
             else:
                 print("Invalid choice. Please enter a number from 1 to 5.")
 
