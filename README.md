@@ -7,19 +7,19 @@
 
 1. **P1 – Student Grade Calculator**
    - Calculates the average, highest, lowest, and pass/fail status of student grades.
-   - Folder: [Open P1 Folder](set1/p1/)
+   - Folder: [Open P1 Folder](set-1/p1/)
 
 2. **P2 – Custom Module**
    - Uses a custom module to calculate student grades.
-   - Folder: [Open P2 Folder](set1/p2/)
+   - Folder: [Open P2 Folder](set-1/p2/)
 
 3. **P3 – Student Record Manager**
    - Adds, removes, searches, and displays student records.
-   - Folder: [Open P3 Folder](set1/p3/)
+   - Folder: [Open P3 Folder](set-1/p3/)
 
 4. **P4 – Safe Menu Program**
    - Uses exception handling to manage invalid input, division by zero, and missing files.
-   - Folder: [Open P4 Folder](set1/p4/)
+   - Folder: [Open P4 Folder](set-1/p4/)
 
 ## How to Run
 
@@ -27,7 +27,7 @@
 python set1/p1/p1_grade_calculator.py
 
 **P2 – Custom Module**
-python set1/p2/your_main_file.py
+python set-1/p2/p2_main.py
 
 **P3 – Student Record Manager**
 python set1/p3/p3_record_manager.py
@@ -39,14 +39,15 @@ python set1/p4/p4_exceptions.py
 ## Screenshots
 
 ### P1 – Student Grade Calculator
-![P1 Screenshot](set1/p1/screenshots/p1_result.png)
+![P1 Output](set-1/p1/screenshots/p1_result.png)
 
 ### P2 – Custom Module
-![P2 Screenshot](set1/p2/screenshots/p2_output.png)
+![P2 Output](set-1/p2/screenshots/p2_output.png)
 
 ### P3 – Student Record Manager
-![P3 Screenshot](set1/p3/screenshots/p3_output.png)
+![P3 Output](set-1/p3/screenshots/p3_output.png)
 
 ### P4 – Safe Menu Program
-![P4 Screenshot](set1/p4/screenshots/p4_output.png)
-![P4 Screenshot](set1/p4/screenshots/open_file_updated_output.png)
+![P4 Output](set-1/p4/screenshots/p4_output.png)
+ 
+![P4 Updated File](set-1/p4/screenshots/open_file_updated_output.png)
