@@ -3,7 +3,11 @@
 **Course Code:** ELEC 4  
 **Title:** Python Programming Activities
 
+<<<<<<< HEAD
 ## Set 1 Python Programming  Activities
+=======
+## Python Activities
+>>>>>>> origin/main
 
 1. **P1 – Student Grade Calculator**
    - Calculates the average, highest, lowest, and pass/fail status of student grades.
